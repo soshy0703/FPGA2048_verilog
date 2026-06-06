@@ -1,0 +1,87 @@
+Copyright 1986-2017 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2017.4 (win64) Build 2086221 Fri Dec 15 20:55:39 MST 2017
+| Date         : Sat Jun  6 14:46:05 2026
+| Host         : sunyuyang running 64-bit major release  (build 9200)
+| Command      : report_control_sets -verbose -file game_control_sets_placed.rpt
+| Design       : game
+| Device       : xc7a35t
+------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Flip-Flop Distribution
+3. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Number of unique control sets                            |    21 |
+| Unused register locations in slices containing registers |    67 |
++----------------------------------------------------------+-------+
+
+
+2. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |               0 |            0 |
+| No           | No                    | Yes                    |             292 |           84 |
+| No           | Yes                   | No                     |              28 |           12 |
+| Yes          | No                    | No                     |               0 |            0 |
+| Yes          | No                    | Yes                    |             128 |           69 |
+| Yes          | Yes                   | No                     |              29 |           13 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+3. Detailed Control Set Information
+-----------------------------------
+
++------------------------------+-------------------------+-----------------------------+------------------+----------------+
+|         Clock Signal         |      Enable Signal      |       Set/Reset Signal      | Slice Load Count | Bel Load Count |
++------------------------------+-------------------------+-----------------------------+------------------+----------------+
+|  shake_2/dout_reg_i_1__1_n_0 |                         | shake_2/dout_reg_i_2__1_n_0 |                1 |              1 |
+|  shake_3/dout_reg_i_1__2_n_0 |                         | shake_3/dout_reg_i_2__2_n_0 |                1 |              1 |
+|  shake_0/dout_reg_i_1_n_0    |                         | shake_0/dout_reg_i_2_n_0    |                1 |              1 |
+|  shake_1/dout_reg_i_1__0_n_0 |                         | shake_1/dout_reg_i_2__0_n_0 |                1 |              1 |
+|  counter_BUFG[10]            | shake_1/s15_reg[0]_0[0] | rst_IBUF                    |                2 |              4 |
+|  counter_BUFG[10]            | shake_1/s0_reg[0][0]    | rst_IBUF                    |                3 |              4 |
+|  counter_BUFG[10]            | shake_0/s3_reg[0][0]    | rst_IBUF                    |                4 |              4 |
+|  counter_BUFG[10]            | shake_1/E[0]            | rst_IBUF                    |                2 |              4 |
+|  counter_BUFG[10]            | shake_1/s7_reg[0]_0[0]  | rst_IBUF                    |                8 |              8 |
+|  counter_BUFG[10]            | shake_1/s8_reg[0][0]    | rst_IBUF                    |                7 |              8 |
+|  counter_BUFG[10]            | shake_1/s2_reg[0][0]    | rst_IBUF                    |                8 |              8 |
+|  counter_BUFG[10]            | shake_0/E[0]            | rst_IBUF                    |                7 |              8 |
+|  clk_vga                     |                         | vga_0/x[9]_i_1_n_0          |                3 |             10 |
+|  clk_vga                     | vga_0/count_v           | rst_IBUF                    |                6 |             11 |
+|  clk_vga                     |                         | rst_IBUF                    |                5 |             14 |
+|  clk_IBUF_BUFG               |                         | rst_IBUF                    |                5 |             16 |
+|  counter_BUFG[10]            | shake_1/s10_reg[0]      | rst_IBUF                    |               11 |             16 |
+|  clk_vga                     | vga_0/flag_i_1_n_0      | vga_0/y[9]_i_1_n_0          |                7 |             18 |
+|  counter_BUFG[10]            | p15                     | rst_IBUF                    |               17 |             64 |
+|  counter_BUFG[10]            |                         | rst_IBUF                    |               36 |            132 |
+|  counter_BUFG[15]            |                         | rst_IBUF                    |               43 |            144 |
++------------------------------+-------------------------+-----------------------------+------------------+----------------+
+
+
++--------+-----------------------+
+| Fanout | Number of ControlSets |
++--------+-----------------------+
+| 1      |                     4 |
+| 4      |                     4 |
+| 8      |                     4 |
+| 10     |                     1 |
+| 11     |                     1 |
+| 14     |                     1 |
+| 16+    |                     6 |
++--------+-----------------------+
+
+

@@ -1,0 +1,13 @@
+#-----------------------------------------------------------
+# Vivado v2017.4 (64-bit)
+# SW Build 2086221 on Fri Dec 15 20:55:39 MST 2017
+# IP Build 2085800 on Fri Dec 15 22:25:07 MST 2017
+# Start of session at: Sat Jun  6 04:17:12 2026
+# Process ID: 32980
+# Current directory: D:/大学课程/基于FPGA的数字系统设计与实践/实践作业/FPGAandGames-main-2048/FPGAandGames-main-2048/2048/verilog/top2048V1
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent36964 D:\大学课程\基于FPGA的数字系统设计与实践\实践作业\FPGAandGames-main-2048\FPGAandGames-main-2048\2048\verilog\top2048V1\top2048.xpr
+# Log file: D:/大学课程/基于FPGA的数字系统设计与实践/实践作业/FPGAandGames-main-2048/FPGAandGames-main-2048/2048/verilog/top2048V1/vivado.log
+# Journal file: D:/大学课程/基于FPGA的数字系统设计与实践/实践作业/FPGAandGames-main-2048/FPGAandGames-main-2048/2048/verilog/top2048V1\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project D:/大学课程/基于FPGA的数字系统设计与实践/实践作业/FPGAandGames-main-2048/FPGAandGames-main-2048/2048/verilog/top2048V1/top2048.xpr

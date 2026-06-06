@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="impl_1" LaunchPart="xc7z020clg484-1" LaunchTime="1780694246">
+  <File Type="PA-TCL" Name="game.tcl"/>
+  <File Type="PWROPT-DCP" Name="game_pwropt.dcp"/>
+  <File Type="REPORTS-TCL" Name="game_reports.tcl"/>
+  <File Type="BG-DRC" Name="game.drc"/>
+  <File Type="OPT-HWDEF" Name="game.hwdef"/>
+  <File Type="OPT-DCP" Name="game_opt.dcp"/>
+  <File Type="OPT-DRC" Name="game_drc_opted.rpt"/>
+  <File Type="PLACE-DCP" Name="game_placed.dcp"/>
+  <File Type="PLACE-PRE-SIMILARITY" Name="game_incremental_reuse_pre_placed.rpt"/>
+  <File Type="POSTPLACE-PWROPT-DCP" Name="game_postplace_pwropt.dcp"/>
+  <File Type="PHYSOPT-DCP" Name="game_physopt.dcp"/>
+  <File Type="BG-BIT" Name="game.bit"/>
+  <File Type="ROUTE-ERROR-DCP" Name="game_routed_error.dcp"/>
+  <File Type="ROUTE-DCP" Name="game_routed.dcp"/>
+  <File Type="ROUTE-BLACKBOX-DCP" Name="game_routed_bb.dcp"/>
+  <File Type="BITSTR-MSK" Name="game.msk"/>
+  <File Type="BG-BGN" Name="game.bgn"/>
+  <File Type="BITSTR-RBT" Name="game.rbt"/>
+  <File Type="BG-BIN" Name="game.bin"/>
+  <File Type="ROUTE-TIMING-PB" Name="game_timing_summary_routed.pb"/>
+  <File Type="RDI-RDI" Name="game.vdi"/>
+  <File Type="POSTROUTE-PHYSOPT-DCP" Name="game_postroute_physopt.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-BLACKBOX-DCP" Name="game_postroute_physopt_bb.dcp"/>
+  <File Type="BITSTR-NKY" Name="game.nky"/>
+  <File Type="BITSTR-BMM" Name="game_bd.bmm"/>
+  <File Type="BITSTR-MMI" Name="game.mmi"/>
+  <File Type="BITSTR-LTX" Name="game.ltx"/>
+  <File Type="BITSTR-SYSDEF" Name="game.sysdef"/>
+  <File Type="WBT-USG" Name="usage_statistics_webtalk.html"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="$PSRCDIR/sources_1/new/gen.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/move.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/random.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/seg.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/shake.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/vgaright/vga.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../数字系统_贪吃蛇实验/vgaright/vga.v"/>
+        <Attr Name="ImportTime" Val="1433230432"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/game.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="game"/>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <File Path="$PSRCDIR/constrs_1/game2048.xdc">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2016"/>
+    <Step Id="init_design"/>
+    <Step Id="opt_design"/>
+    <Step Id="power_opt_design"/>
+    <Step Id="place_design"/>
+    <Step Id="post_place_power_opt_design"/>
+    <Step Id="phys_opt_design"/>
+    <Step Id="route_design"/>
+    <Step Id="post_route_phys_opt_design"/>
+    <Step Id="write_bitstream"/>
+  </Strategy>
+</GenRun>
